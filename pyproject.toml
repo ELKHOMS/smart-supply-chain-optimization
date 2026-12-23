@@ -1,0 +1,20 @@
+[project]
+name = "supplyiq"
+version = "1.0.0"
+description = "Inventory and supply chain optimisation: forecasting, safety stock, reorder points, supplier scorecards, purchase orders and policy simulation."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning", "ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008"]
