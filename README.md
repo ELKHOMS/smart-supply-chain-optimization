@@ -14,6 +14,8 @@ from their delivery history, and replays a year of demand to compare the current
 > invented. Real supply-chain records (purchase orders, supplier deliveries) are private, so the code is built to
 > load your own CSVs in the same format. See [data/sample/README.md](data/sample/README.md).
 
+**Live demo:** https://elkhoms-supply-chain.streamlit.app
+
 ![Overview](docs/screenshots/01_overview.png)
 
 ## What the demo shows
