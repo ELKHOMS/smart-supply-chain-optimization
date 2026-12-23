@@ -1,0 +1,43 @@
+product_id,sku,name,category,unit_cost,unit_price,holding_cost_rate,ordering_cost,min_order_qty,shelf_life_days,service_level,supplier_id,active
+1,FRE-001,Tomatoes 1kg,Fresh produce,108.49,159.16,0.35,200.0,1,7.0,0.97,1,True
+2,FRE-002,Cucumbers 1kg,Fresh produce,60.41,78.06,0.35,120.0,6,7.0,0.97,1,True
+3,FRE-003,Potatoes 2kg,Fresh produce,96.78,136.48,0.35,120.0,24,7.0,0.97,1,True
+4,FRE-004,Onions 2kg,Fresh produce,65.67,88.82,0.35,200.0,24,7.0,0.97,1,True
+5,FRE-005,Bananas 1kg,Fresh produce,29.55,42.44,0.35,200.0,1,7.0,0.97,1,True
+6,FRE-006,Oranges 2kg,Fresh produce,106.6,145.9,0.35,200.0,24,7.0,0.97,1,True
+7,DAI-007,Full-cream milk 1L,Dairy,105.59,138.71,0.35,150.0,12,14.0,0.97,2,True
+8,DAI-008,Low-fat milk 1L,Dairy,50.5,77.88,0.35,120.0,12,14.0,0.97,2,True
+9,DAI-009,Plain yoghurt 4-pack,Dairy,34.83,46.29,0.35,200.0,1,14.0,0.97,2,True
+10,DAI-010,White cheese 500g,Dairy,82.17,100.96,0.35,200.0,24,14.0,0.97,2,True
+11,DAI-011,Butter 200g,Dairy,111.93,154.95,0.35,80.0,1,14.0,0.97,2,True
+12,DAI-012,Cream 250ml,Dairy,34.82,41.58,0.35,200.0,24,14.0,0.97,2,True
+13,BEV-013,Mineral water 1.5L x6,Beverages,49.68,59.18,0.25,200.0,1,,0.95,3,True
+14,BEV-014,Orange juice 1L,Beverages,46.55,65.1,0.25,120.0,12,,0.95,3,True
+15,BEV-015,Cola 330ml x6,Beverages,112.54,133.01,0.25,150.0,24,,0.95,3,True
+16,BEV-016,Iced tea 1L,Beverages,78.39,115.5,0.25,200.0,12,,0.95,3,True
+17,BEV-017,Mango juice 1L,Beverages,46.76,71.58,0.25,200.0,12,,0.95,3,True
+18,BEV-018,Sparkling water 1L,Beverages,65.74,90.25,0.25,200.0,24,,0.95,3,True
+19,SNA-019,Potato chips 150g,Snacks,111.35,134.22,0.25,80.0,6,180.0,0.95,4,True
+20,SNA-020,Salted peanuts 200g,Snacks,88.31,124.78,0.25,200.0,24,180.0,0.95,4,True
+21,SNA-021,Chocolate wafer 6-pack,Snacks,110.53,164.79,0.25,150.0,1,180.0,0.95,4,True
+22,SNA-022,Date bars 12-pack,Snacks,115.67,156.43,0.25,80.0,12,180.0,0.95,4,True
+23,SNA-023,Crackers 300g,Snacks,99.3,143.99,0.25,200.0,1,180.0,0.95,4,True
+24,SNA-024,Mixed nuts 250g,Snacks,13.23,15.76,0.25,120.0,1,180.0,0.95,4,True
+25,HOU-025,Dish soap 1L,Household,74.12,92.01,0.25,80.0,12,,0.95,5,True
+26,HOU-026,Laundry powder 3kg,Household,81.7,114.87,0.25,80.0,1,,0.95,5,True
+27,HOU-027,Glass cleaner 500ml,Household,13.68,17.86,0.25,200.0,6,,0.95,5,True
+28,HOU-028,Garbage bags 30,Household,97.28,119.44,0.25,200.0,24,,0.95,5,True
+29,HOU-029,Kitchen towels 4,Household,18.78,26.75,0.25,80.0,12,,0.95,5,True
+30,HOU-030,Bleach 2L,Household,108.01,133.91,0.25,120.0,1,,0.95,5,True
+31,PER-031,Shampoo 400ml,Personal care,36.31,48.98,0.25,200.0,12,,0.95,6,True
+32,PER-032,Toothpaste 125ml,Personal care,50.21,66.15,0.25,150.0,12,,0.95,6,True
+33,PER-033,Shower gel 500ml,Personal care,92.31,128.7,0.25,200.0,6,,0.95,6,True
+34,PER-034,Hand soap 4-pack,Personal care,17.1,25.91,0.25,150.0,6,,0.95,6,True
+35,PER-035,Deodorant 150ml,Personal care,107.0,141.12,0.25,120.0,12,,0.95,6,True
+36,PER-036,Razor blades 5,Personal care,49.52,59.61,0.25,80.0,12,,0.95,6,True
+37,PAC-037,Paper bags 100,Packaging,108.42,132.98,0.25,200.0,1,,0.95,7,True
+38,PAC-038,Cling film 30m,Packaging,102.42,150.3,0.25,150.0,6,,0.95,7,True
+39,PAC-039,Foil 25m,Packaging,57.82,76.32,0.25,120.0,6,,0.95,7,True
+40,PAC-040,Food boxes 50,Packaging,88.82,117.34,0.25,80.0,24,,0.95,7,True
+41,PAC-041,Plastic cups 100,Packaging,24.57,35.47,0.25,200.0,24,,0.95,7,True
+42,PAC-042,Napkins 500,Packaging,72.39,97.37,0.25,200.0,24,,0.95,7,True
